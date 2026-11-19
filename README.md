@@ -1,5 +1,8 @@
 # 🧠 Wiki Pense-Bête
 
+![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightblue?style=flat)
+
+
 > Collection de notes et tutoriels Linux — Arch Linux, openSUSE Tumbleweed, Ubuntu & Solus.
 >
 > **Navigation** : [Table des matières](#📖-table-des-matières)
