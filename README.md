@@ -1,24 +1,16 @@
 # 🧠 Wiki Pense-Bête
 
-![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightblue?style=flat)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightblue?style=flat)](LICENSE)
 
-
-> Collection de notes et tutoriels Linux — Arch Linux, openSUSE Tumbleweed, Ubuntu & Solus.
+> Collection de notes et tutoriels Linux — Arch Linux, openSUSE Tumbleweed, Ubuntu, Solus & Fedora.
 >
-> **Navigation** : [Table des matières](#📖-table-des-matières)
+> **Navigation** : [Table des matières](#-table-des-matières) · chaque lien pointe vers la page correspondante du dépôt.
 
 ---
 
 ## 📖 Table des matières
 
-| 📦 Installation & Paquets | 🖥️ Système & Boot | 🔒 Réseau & VPN | 🛠️ Logiciels & Outils | 🎮 Gaming & Multimédia |
-|---|---|---|---|---|
-| [Installation AUR sous Arch + Octopi](Installation%20AUR%20sous%20Arch%20%2BOctopi.md) | [Grub et double boot](Grub%20et%20double%20boot.md) | [VPN Solus](VPN%20solus.md) | [Zen Browser](Zen%20Browser.md) | [Gaming](Gaming.md) |
-| [Commandes pour Arch-update](Commande%20pour%20Arch-update.md) | [Mettre dernière version KDE sur Kubuntu 25.10](Mettre%20derni%C3%A8re%20version%20kde%20sur%20kubuntu%2025.10.md) | [VPN sous Archlinux](VPN%20sous%20Archlinux.md) | [Kdrive (Obsolète)](Kdrive%20.md) | [Réglage Easy Effect](Easy%20effect.png) |
-| [Désinstaller appli en .DEB](D%C3%A9sinstaller%20appli%20en%20.DEB.md) | [Mesa sur Ubuntu](Mesa%20sur%20Ubuntu.md) | — | [Fish](Fish.md) | [Optimisation Tumbleweed + Liquorix](Optimisation%20de%20Opensuse%20Tumblewwed%20avec%20Liquorix.md) |
-| — | — | — | [Commandes diverses](Commandes%20divers.md) | — |
-| — | — | — | [Fastfetch custom](Fastfetch%20custom.md) | — |
-| — | — | — | [Fastfetch profiles](Fastfetch%20profiles.md) | — |
+[📦 Installation & Paquets](#-installation--paquets) · [🖥️ Système & Boot](#-système--boot) · [🔒 Réseau & VPN](#-réseau--vpn) · [🛠️ Logiciels & Outils](#-logiciels--outils) · [🎮 Gaming & Multimédia](#-gaming--multimédia) · [🌀 openSUSE Tumbleweed](#-opensuse-tumbleweed)
 
 ---
 
@@ -33,6 +25,7 @@
 - ⚡ [Grub et double boot](Grub%20et%20double%20boot.md)
 - 🐧 [Mettre la dernière version KDE sur Kubuntu 25.10](Mettre%20derni%C3%A8re%20version%20kde%20sur%20kubuntu%2025.10.md)
 - 📊 [Mesa sur Ubuntu](Mesa%20sur%20Ubuntu.md)
+- 🎩 [Fedora Workstation — revue](Fedora-Workstation-revue.md)
 
 ## 🔒 Réseau & VPN
 
@@ -42,7 +35,7 @@
 ## 🛠️ Logiciels & Outils
 
 - 🌐 [Zen Browser](Zen%20Browser.md)
-- 📁 [Kdrive (Obsolète)](Kdrive%20.md)
+- 📁 [Kdrive (obsolète)](Kdrive%20.md)
 - 🐟 [Fish](Fish.md)
 - ⌨️ [Commandes diverses](Commandes%20divers.md)
 - 🌟 [Fastfetch custom](Fastfetch%20custom.md)
@@ -60,4 +53,4 @@
 
 ---
 
-<p align="center"><em>Notes personnelles — chaque lien pointe vers la page correspondante du wiki.</em></p>
+<em>Notes personnelles — chaque lien pointe vers la page correspondante du dépôt.</em>
